@@ -1,23 +1,29 @@
 ﻿numero_commande;transporteur;lien_tracking;date_prevue;statut_brut;statut_normalise;jours_retard;date_livraison_reelle;date_extraction
-SA26241b;HEP;https://myportal.heppner-group.com/tracking/U0EyNjI0MWImMzMzMDAmRlI%3D;2026-10-15;;En retard;15;;2026-10-30 13:02
-SA26245c;JOY;https://eschenker.dbschenker.com/app/tracking-public/?language_region=fr-FR_FR&refType=ShippersRefNo&uiMode=&refNumber=YFuhrYanm7j4gjGAG;2026-10-16;Livré;Livré;0;2026-10-16;2026-10-30 13:02
-FR26989;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=S03MTxDMUXzKDuqxH;2026-10-21;Livré;Livré;0;2026-10-22;2026-10-30 13:02
-EXSA26188;UPS;https://www.ups.com/track?loc=fr_FR&tracknum=&requester=UPSHome/trackdetails;2026-10-21;Livré;Livré;0;2026-10-22;2026-10-30 13:02
-EXSA26189;UPS;https://www.ups.com/track?loc=fr_FR&tracknum=1Z4V5E800431482215&requester=UPSHome/trackdetails;2026-10-23;Livré;Livré;0;2026-10-22;2026-10-30 13:02
-SA26252;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=I95ZjdqVX2e2O2XlF;2026-10-23;Livré;Livré;0;2026-10-29;2026-10-30 13:02
-FR261056;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=yRGhbphvuK8BvCZTm;2026-10-27;Livré;Livré;0;2026-10-30;2026-10-30 13:02
-FR261042c;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=dH62hrwhuCypwzE8Q;2026-10-27;Livré;Livré;0;2026-10-27;2026-10-30 13:02
-FR261065;HEP;https://myportal.heppner-group.com/tracking/RlIyNjEwNjUmNTkzMTAmRlI%3D;2026-10-29;mise en livraison;En cours;0;;2026-10-30 13:02
-SA26255;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=WRgEaJAvIg3NFe53C;2026-10-29;;En retard;1;;2026-10-30 13:03
-FR261066;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=Y2lLt3VOkYGddg9dR;2026-10-30;Livré;Livré;0;2026-10-30;2026-10-30 13:03
-FR261064;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=4mOiwDNRBjzDgugCX;2026-10-30;Livré;Livré;0;2026-10-29;2026-10-30 13:03
-SA26258;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=84uefZAk0l6hTSZfV;2026-11-02;;À vérifier;0;;2026-10-30 13:03
-SA26259;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=aiizgd08yqjO5PPIn;2026-11-02;Livré;Livré;0;2026-10-30;2026-10-30 13:03
-EXSA26199;UPS;https://www.ups.com/track?loc=fr_FR&tracknum=1Z4V5E806817895883&requester=UPSHome/trackdetails;2026-11-02;Livré;Livré;0;2026-10-30;2026-10-30 13:03
-FR261033;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=Tuj2yuR4pN0hrkWLw;2026-11-02;;À vérifier;0;;2026-10-30 13:03
-SA26256;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=2uVfIfAdrUeWKXz34;2026-11-03;Livré;Livré;0;2026-10-30;2026-10-30 13:03
-SAMA26125;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=m0BgoZUlZep9zw680;2026-11-03;;À vérifier;0;;2026-10-30 13:03
-SAMA26122b;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=dKnMoDIkPeZcxOIhc;2026-11-03;;À vérifier;0;;2026-10-30 13:03
-FR261067;JOY;https://eschenker.dbschenker.com/app/tracking-public/?language_region=fr-FR_FR&refType=ShippersRefNo&uiMode=&refNumber=T9fAukw7kEK0Pjix6;2026-11-03;en livraison;En cours;0;;2026-10-30 13:03
-SAMA26126;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=y0qIci9xxbl3uFUBl;2026-11-03;;À vérifier;0;;2026-10-30 13:03
-EXSA26200;UPS;https://www.ups.com/track?loc=fr_FR&tracknum=1Z4V5E800405804103&requester=UPSHome/trackdetails;2026-11-06;;À vérifier;0;;2026-10-30 13:04
+EXSA26214b;UPS;https://www.ups.com/track?loc=fr_FR&tracknum=1Z4V5E800405162360&requester=UPSHome/trackdetails;2026-11-18;[ERREUR: RuntimeError];En retard;15;;2026-12-03 07:36
+FR261156;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=IOOh7rVHs76vV5JNd;2026-11-27;Livré;Livré;0;2026-12-02;2026-12-03 07:36
+FR261164;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=pgZCX2Jv9y7fvSsyu;2026-11-30;en livraison;En cours;0;;2026-12-03 07:36
+FR261177;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=3eXs6HN5lWnHo5TBd;2026-12-01;en livraison;En cours;0;;2026-12-03 07:36
+FR261172;JOY;https://eschenker.dbschenker.com/app/tracking-public/?language_region=fr-FR_FR&refType=ShippersRefNo&uiMode=&refNumber=H7WErypGFMhz2eBGg;2026-12-01;en cours de livraison;En cours;0;;2026-12-03 07:36
+FR261165;JOY;https://eschenker.dbschenker.com/app/tracking-public/?language_region=fr-FR_FR&refType=ShippersRefNo&uiMode=&refNumber=rSlRjgdaIHF4mm2HR;2026-12-01;mise en livraison;En cours;0;;2026-12-03 07:36
+FR261148;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=p7IzWTJMreFLecz0l;2026-12-02;Livré;Livré;0;2026-12-02;2026-12-03 07:36
+FR261058;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=0c2qLeWlyZLFBtqNT;2026-12-02;;En retard;1;;2026-12-03 07:37
+FR261188;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=KO6Q5FiWDBv6oJCsa;2026-12-03;Livré;Livré;0;2026-12-02;2026-12-03 07:37
+FR261179;JOY;https://eschenker.dbschenker.com/app/tracking-public/?language_region=fr-FR_FR&refType=ShippersRefNo&uiMode=&refNumber=iQ7hWwFjo0k6DAX5W;2026-12-03;mise en livraison;En cours;0;;2026-12-03 07:37
+FR261182;HEP;https://myportal.heppner-group.com/tracking/RlIyNjExODImNTExMDAmRlI%3D;2026-12-03;mise en livraison;En cours;0;;2026-12-03 07:37
+FR261183;HEP;https://myportal.heppner-group.com/tracking/RlIyNjExODMmNTExMDAmRlI%3D;2026-12-03;mise en livraison;En cours;0;;2026-12-03 07:37
+FR261185;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=C07t8T4ynTBii2k9i;2026-12-03;Livré;Livré;0;2026-12-02;2026-12-03 07:37
+SAMA26137;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=0QUJaVQTCxWyGq56A;2026-12-03;Livré;Livré;0;2026-12-02;2026-12-03 07:37
+FR261187;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=EoyMIwE1NBXMdQQKc;2026-12-03;;À vérifier;0;;2026-12-03 07:37
+SAMA26136;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=Y2xkpvAspBoIGqlpe;2026-12-03;Livré;Livré;0;2026-12-02;2026-12-03 07:37
+FR261180;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=kiLYxojj2p0vfx236;2026-12-03;;À vérifier;0;;2026-12-03 07:37
+FR261170b;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=n0nlbTfD1auxWP1ZE;2026-12-03;en livraison;En cours;0;;2026-12-03 07:37
+FR261168;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=MM99vQWIgjHxTiXOK;2026-12-03;Livré;Livré;0;2026-12-02;2026-12-03 07:37
+FR261176;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=593gtOg8oEa4tqppy;2026-12-04;en livraison;En cours;0;;2026-12-03 07:37
+FR261192;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=X7MUVdiFHt9TD0eQz;2026-12-04;Livré;Livré;0;2026-12-02;2026-12-03 07:37
+SAMA26138;;;2026-12-04;;À vérifier;0;;2026-12-03 07:37
+FR261190;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=KxEvVtlQAty6DGQaY;2026-12-04;;À vérifier;0;;2026-12-03 07:38
+FR261184;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=ay4JQHOnANunkHdik;2026-12-07;en livraison;En cours;0;;2026-12-03 07:38
+FR261181;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=0I6BJ4Dv4KfFDNvZD;2026-12-07;mise en livraison;En cours;0;;2026-12-03 07:38
+SA26286;VCV;http://vcv.teliway.com/suivicolis-0b31d1c81c2f29eaf6c8333d3f5ccaf8-VEO-FBL&sReference=1086uPRHD7njk8JRq;2026-12-07;;À vérifier;0;;2026-12-03 07:38
+EXSA26227;UPS;https://www.ups.com/track?loc=fr_FR&tracknum=1Z4V5E800422223637&requester=UPSHome/trackdetails;2026-12-07;;À vérifier;0;;2026-12-03 07:38
+EXSA26228;UPS;https://www.ups.com/track?loc=fr_FR&tracknum=1Z4V5E800410269978&requester=UPSHome/trackdetails;2026-12-10;;À vérifier;0;;2026-12-03 07:38
